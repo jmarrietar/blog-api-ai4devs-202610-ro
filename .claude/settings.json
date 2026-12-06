@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /Users/josemiguel-home/Documents/blog/blog-api/.claude/hooks/marcadores.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

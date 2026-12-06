@@ -7,29 +7,54 @@ Esto no es papeleo. Lo que se revisa es **cómo pediste las cosas**, no solo lo 
 resultado flojo con un prompt bueno y un resultado flojo con un prompt vago necesitan feedback
 distinto, y sin este archivo no se distinguen.
 
-## Cómo rellenarlo
 
-- Un apartado `## Prompt N` por cada prompt.
-- **Pega el prompt tal cual lo lanzaste**, dentro del bloque de código, aunque ocupe diez líneas
-  y aunque tenga faltas. No lo reescribas para que quede bien: el que arreglaste mentalmente
-  después no es el que lanzaste.
-- Incluye también los que **no funcionaron**. Suelen ser los más útiles de leer.
-- `Modelo` y `Herramienta` en todos. Si cambiaste de una a otra a mitad, se nota aquí.
-
-Borra el ejemplo de abajo cuando escribas el primero.
 
 ---
 
+
 ## Prompt 1
 
-**Modelo:** Opus 1M xHigh
+**Modelo:** Opus
 **Herramienta:** Claude Code
 
 ```
-Este es el ejemplo. Bórralo.
-
-El prompt va aquí dentro, entero y con sus saltos de línea,
-para que se sepa dónde empieza y dónde acaba.
+En blog-api Crea un CLAUDE.md en la raiz; este repo es el dueño del contenido y todo archivo nuevo debe empezar con un comentario que lo indique. 
 ```
 
-**Qué salió:** (opcional, una línea) funcionó a la primera / tuve que insistir / me inventó una ruta que no existe.
+## Prompt 2
+
+**Modelo:** Opus
+**Herramienta:** Claude Code
+
+```
+En blog-ai Crea un CLAUDE.md en la raiz: los nombres de los campos del contrato publico deben escribirse en español, nunca en ingles. Las reglas son distintas para poder reconocer despues cual se aplico.
+```
+
+## Prompt 3
+
+**Modelo:** Opus
+**Herramienta:** Claude Code
+
+```
+Crea un hook que se ejecute al escirbir o editar un archivo, mediante PostToolUse para las herramientas Write y Edit. Debe añadir una línea a MARCADORES-<nombre-del-repo>.txt, en la raíz de su propio repositorio, con la fecha, la herramienta utilizada y la ruta del archivo modificado. Pide que use rutas absolutas: el hook tendrá que registrar cambios en archivos situados fuera de su repositorio.
+```
+
+## Prompt 4
+
+**Modelo:** Opus
+**Herramienta:** Claude Code
+
+```
+Una skill sencilla llamada marcador-<nombre-del-repo>, cuya descripción indique a qué repositorio pertenece.
+```
+## Prompt 5
+
+
+**Modelo:** Opus
+**Herramienta:** Claude Code
+
+```
+Ok clase ResultadoBusqueda, en ../blog-ai/app/esquemas.py, un campo que indique cuántos fragmentos del artículo han   
+  coincidido con la búsqueda. Indica que debe modificar solo ese archivo y utilizar la herramienta de edición de        
+  archivos, nunca un script. 
+```
